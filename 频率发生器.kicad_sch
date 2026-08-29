@@ -3552,7 +3552,7 @@
 		(uuid "269f6ca8-6b1a-40eb-aaa9-c7bcbc967ae9")
 	)
 	(junction
-		(at 96.52 116.84)
+		(at 96.52 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "294d110e-46e0-48e7-8d3e-5438aedc322f")
@@ -3738,6 +3738,12 @@
 		(uuid "74d5853c-8bef-46af-a351-c005c24b4718")
 	)
 	(junction
+		(at 96.52 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7762bef6-1042-4fd6-9546-ed361f9fb38f")
+	)
+	(junction
 		(at 35.56 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3750,7 +3756,7 @@
 		(uuid "7946d4a4-6ffc-4227-8070-01fbfdd113a6")
 	)
 	(junction
-		(at 96.52 148.59)
+		(at 96.52 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7a5c85ae-028e-44a2-8b27-7df8122b23a5")
@@ -3952,6 +3958,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ec36228b-053b-4f4e-8eef-a2ef7f831668")
+	)
+	(junction
+		(at 96.52 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ed2ea9a2-3dde-442a-bbdc-a381a5a1bbf9")
 	)
 	(junction
 		(at 35.56 175.26)
@@ -4811,6 +4823,16 @@
 	)
 	(wire
 		(pts
+			(xy 97.79 114.3) (xy 96.52 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "953a9d64-aa84-4fd3-91b3-f82f7c466ce0")
+	)
+	(wire
+		(pts
 			(xy 36.83 165.1) (xy 36.83 154.94)
 		)
 		(stroke
@@ -4881,7 +4903,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 116.84) (xy 96.52 105.41)
+			(xy 96.52 114.3) (xy 96.52 105.41)
 		)
 		(stroke
 			(width 0)
@@ -4928,6 +4950,16 @@
 			(type default)
 		)
 		(uuid "b62fe05f-8192-4583-8f14-c2d70262295a")
+	)
+	(wire
+		(pts
+			(xy 96.52 114.3) (xy 96.52 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9a49b1f-a142-4f12-b1a0-f1ee185178d6")
 	)
 	(wire
 		(pts
@@ -5071,6 +5103,16 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 146.05) (xy 96.52 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf450777-a994-4690-8592-195172ded2b0")
+	)
+	(wire
+		(pts
 			(xy 72.39 86.36) (xy 71.12 86.36)
 		)
 		(stroke
@@ -5171,7 +5213,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 137.16) (xy 96.52 148.59)
+			(xy 96.52 137.16) (xy 96.52 146.05)
 		)
 		(stroke
 			(width 0)
@@ -7143,7 +7185,7 @@
 	)
 	(symbol
 		(lib_id "power:Earth")
-		(at 111.76 153.67 270)
+		(at 111.76 151.13 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7154,7 +7196,7 @@
 		(fields_autoplaced yes)
 		(uuid "1e0f8200-8f27-4d77-bd5d-8a9565eedee9")
 		(property "Reference" "#PWR018"
-			(at 105.41 153.67 0)
+			(at 105.41 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7165,7 +7207,7 @@
 			)
 		)
 		(property "Value" "Earth"
-			(at 107.95 153.6699 90)
+			(at 107.95 151.1299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7176,7 +7218,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 111.76 153.67 0)
+			(at 111.76 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7187,7 +7229,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 153.67 0)
+			(at 111.76 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7198,7 +7240,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"Earth\""
-			(at 111.76 153.67 0)
+			(at 111.76 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7313,7 +7355,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 100.33 148.59 90)
+		(at 100.33 146.05 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7324,7 +7366,7 @@
 		(fields_autoplaced yes)
 		(uuid "20d09155-8f4d-4e5e-a8c8-964f69fc5440")
 		(property "Reference" "C10"
-			(at 99.441 140.97 90)
+			(at 99.441 138.43 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7334,7 +7376,7 @@
 			)
 		)
 		(property "Value" "47μF"
-			(at 99.441 143.51 90)
+			(at 99.441 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7344,7 +7386,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 104.14 147.6248 0)
+			(at 104.14 145.0848 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7355,7 +7397,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 148.59 0)
+			(at 100.33 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7366,7 +7408,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 100.33 148.59 0)
+			(at 100.33 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9400,7 +9442,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 100.33 116.84 90)
+		(at 101.6 114.3 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9411,7 +9453,7 @@
 		(fields_autoplaced yes)
 		(uuid "5a504cb5-dc6a-4f19-a44b-15d57dc16b88")
 		(property "Reference" "C7"
-			(at 99.441 109.22 90)
+			(at 100.711 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9421,7 +9463,7 @@
 			)
 		)
 		(property "Value" "47μF"
-			(at 99.441 111.76 90)
+			(at 100.711 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9431,7 +9473,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 104.14 115.8748 0)
+			(at 105.41 113.3348 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9442,7 +9484,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 116.84 0)
+			(at 101.6 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9453,7 +9495,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 100.33 116.84 0)
+			(at 101.6 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9480,7 +9522,7 @@
 	)
 	(symbol
 		(lib_id "power:Earth")
-		(at 111.76 121.92 270)
+		(at 113.03 119.38 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9491,7 +9533,7 @@
 		(fields_autoplaced yes)
 		(uuid "5f2886a9-49b7-4f44-9d43-ef76447aee28")
 		(property "Reference" "#PWR014"
-			(at 105.41 121.92 0)
+			(at 106.68 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9502,7 +9544,7 @@
 			)
 		)
 		(property "Value" "Earth"
-			(at 107.95 121.9199 90)
+			(at 109.22 119.3799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9513,7 +9555,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 111.76 121.92 0)
+			(at 113.03 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9524,7 +9566,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 121.92 0)
+			(at 113.03 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9535,7 +9577,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"Earth\""
-			(at 111.76 121.92 0)
+			(at 113.03 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12010,28 +12052,28 @@
 			)
 		)
 		(pin "4"
-			(uuid "493fc671-0232-42aa-9ad7-1b5e3b25d38f")
+			(uuid "493fc671-0232-42aa-9ad7-1b5e3b25d390")
 		)
 		(pin "6"
-			(uuid "505107f8-c89f-46c4-a109-3a8ef3d01b52")
+			(uuid "505107f8-c89f-46c4-a109-3a8ef3d01b53")
 		)
 		(pin "1"
-			(uuid "e9faec49-bbcf-4d2a-bc49-451398085ad6")
+			(uuid "e9faec49-bbcf-4d2a-bc49-451398085ad7")
 		)
 		(pin "3"
-			(uuid "cda93daa-1b13-4f4d-ad00-95ce274bd3d0")
+			(uuid "cda93daa-1b13-4f4d-ad00-95ce274bd3d1")
 		)
 		(pin "2"
-			(uuid "dbe18c30-4225-40d0-870e-83ce4e134a94")
+			(uuid "dbe18c30-4225-40d0-870e-83ce4e134a95")
 		)
 		(pin "7"
-			(uuid "70e3b22d-422a-4c31-9663-6e0022278b92")
+			(uuid "70e3b22d-422a-4c31-9663-6e0022278b93")
 		)
 		(pin "5"
-			(uuid "01e70bf5-7307-422e-9f23-78f87c3c918f")
+			(uuid "01e70bf5-7307-422e-9f23-78f87c3c9190")
 		)
 		(pin "8"
-			(uuid "053d77bd-796c-4c35-b9e5-17548ee7929e")
+			(uuid "053d77bd-796c-4c35-b9e5-17548ee7929f")
 		)
 		(instances
 			(project "频率发生器"
@@ -13236,7 +13278,7 @@
 	)
 	(symbol
 		(lib_id "Device:Buzzer")
-		(at 114.3 151.13 0)
+		(at 114.3 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13247,7 +13289,7 @@
 		(fields_autoplaced yes)
 		(uuid "bdd6fd40-1778-41e5-98f3-bbecda1beacc")
 		(property "Reference" "BZ3"
-			(at 118.11 149.8599 0)
+			(at 118.11 147.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13258,7 +13300,7 @@
 			)
 		)
 		(property "Value" "Buzzer"
-			(at 118.11 152.3999 0)
+			(at 118.11 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13269,7 +13311,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 113.665 148.59 90)
+			(at 113.665 146.05 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13280,7 +13322,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.665 148.59 90)
+			(at 113.665 146.05 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13291,7 +13333,7 @@
 			)
 		)
 		(property "Description" "Buzzer, polarized"
-			(at 114.3 151.13 0)
+			(at 114.3 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13569,7 +13611,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 107.95 116.84 90)
+		(at 109.22 114.3 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13580,7 +13622,7 @@
 		(fields_autoplaced yes)
 		(uuid "c590410a-eba7-4609-83ef-63299f00e23b")
 		(property "Reference" "R8"
-			(at 107.95 110.49 90)
+			(at 109.22 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13590,7 +13632,7 @@
 			)
 		)
 		(property "Value" "220Ω"
-			(at 107.95 113.03 90)
+			(at 109.22 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13600,7 +13642,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 107.95 118.618 90)
+			(at 109.22 116.078 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13611,7 +13653,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 107.95 116.84 0)
+			(at 109.22 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13622,7 +13664,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 107.95 116.84 0)
+			(at 109.22 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13977,7 +14019,7 @@
 	)
 	(symbol
 		(lib_id "Device:Buzzer")
-		(at 114.3 119.38 0)
+		(at 115.57 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13988,7 +14030,7 @@
 		(fields_autoplaced yes)
 		(uuid "cce9b10c-1912-486f-9c1c-76fa51014f14")
 		(property "Reference" "BZ2"
-			(at 118.11 118.1099 0)
+			(at 119.38 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13999,7 +14041,7 @@
 			)
 		)
 		(property "Value" "Buzzer"
-			(at 118.11 120.6499 0)
+			(at 119.38 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14010,7 +14052,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 113.665 116.84 90)
+			(at 114.935 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14021,7 +14063,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.665 116.84 90)
+			(at 114.935 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14032,7 +14074,7 @@
 			)
 		)
 		(property "Description" "Buzzer, polarized"
-			(at 114.3 119.38 0)
+			(at 115.57 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14884,28 +14926,28 @@
 			)
 		)
 		(pin "4"
-			(uuid "493fc671-0232-42aa-9ad7-1b5e3b25d38f")
+			(uuid "493fc671-0232-42aa-9ad7-1b5e3b25d391")
 		)
 		(pin "6"
-			(uuid "505107f8-c89f-46c4-a109-3a8ef3d01b52")
+			(uuid "505107f8-c89f-46c4-a109-3a8ef3d01b54")
 		)
 		(pin "1"
-			(uuid "e9faec49-bbcf-4d2a-bc49-451398085ad6")
+			(uuid "e9faec49-bbcf-4d2a-bc49-451398085ad8")
 		)
 		(pin "3"
-			(uuid "cda93daa-1b13-4f4d-ad00-95ce274bd3d0")
+			(uuid "cda93daa-1b13-4f4d-ad00-95ce274bd3d2")
 		)
 		(pin "2"
-			(uuid "dbe18c30-4225-40d0-870e-83ce4e134a94")
+			(uuid "dbe18c30-4225-40d0-870e-83ce4e134a96")
 		)
 		(pin "7"
-			(uuid "70e3b22d-422a-4c31-9663-6e0022278b92")
+			(uuid "70e3b22d-422a-4c31-9663-6e0022278b94")
 		)
 		(pin "5"
-			(uuid "01e70bf5-7307-422e-9f23-78f87c3c918f")
+			(uuid "01e70bf5-7307-422e-9f23-78f87c3c9191")
 		)
 		(pin "8"
-			(uuid "053d77bd-796c-4c35-b9e5-17548ee7929e")
+			(uuid "053d77bd-796c-4c35-b9e5-17548ee792a0")
 		)
 		(instances
 			(project "频率发生器"
@@ -15521,7 +15563,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 107.95 148.59 90)
+		(at 107.95 146.05 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15532,7 +15574,7 @@
 		(fields_autoplaced yes)
 		(uuid "f806132b-5fcf-4b76-9611-d7197ada2735")
 		(property "Reference" "R11"
-			(at 107.95 142.24 90)
+			(at 107.95 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15542,7 +15584,7 @@
 			)
 		)
 		(property "Value" "220Ω"
-			(at 107.95 144.78 90)
+			(at 107.95 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15552,7 +15594,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 107.95 150.368 90)
+			(at 107.95 147.828 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15563,7 +15605,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 107.95 148.59 0)
+			(at 107.95 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15574,7 +15616,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 107.95 148.59 0)
+			(at 107.95 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
